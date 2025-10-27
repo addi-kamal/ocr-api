@@ -31,3 +31,4 @@ async def ocr_endpoint(file: UploadFile = File(...)):
         return JSONResponse(content={"filename": filename, "text": text_result.strip()})
     except Exception as e:
         return JSONResponse(status_code=500, content={"error": str(e)})
+#update ocr for test
